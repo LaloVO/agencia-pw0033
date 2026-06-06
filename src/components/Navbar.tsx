@@ -62,7 +62,7 @@ const Navbar = () => {
             <LogoSVG />
             <div className="flex flex-col">
               <span className="font-serif text-lg leading-none tracking-widest font-semibold text-primary">
-                {site?.site_name?.toUpperCase().replace('INMOBILIARIA', '').trim() || 'ROOT'}
+                {site?.site_name?.toUpperCase().replace('INMOBILIARIA', '').trim() || 'AGENCIA'}
               </span>
               <span className="font-sans text-[8px] leading-none tracking-[0.25em] text-muted uppercase mt-0.5">
                 Inmobiliaria
@@ -133,7 +133,7 @@ const Navbar = () => {
               <LogoSVG />
               <div className="flex flex-col">
                 <span className="font-serif text-md leading-none tracking-widest font-semibold text-primary">
-                  ROOT
+                  AGENCIA
                 </span>
                 <span className="font-sans text-[7px] leading-none tracking-[0.25em] text-muted uppercase">
                   Inmobiliaria

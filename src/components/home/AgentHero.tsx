@@ -125,7 +125,7 @@ const AgentHero = () => {
           }`}>
             <TreePine className="w-4 h-4 text-primary" />
             <span className="text-[10px] tracking-[0.25em] font-sans font-semibold uppercase text-muted-foreground">
-              {site?.site_name || 'ROOT INMOBILIARIA'}
+              {site?.site_name || 'AGENCIA'}
             </span>
           </div>
 

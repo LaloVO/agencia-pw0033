@@ -28,7 +28,7 @@ const BioAgent = () => {
     return () => observer.disconnect();
   }, []);
 
-  const agentName = user?.nombre_usuario || 'Asesor ROOT';
+  const agentName = user?.nombre_usuario || 'Asesor Demo';
   const agentPhone = user?.telefono_usuario || '';
   const agentEmail = user?.email_usuario || '';
   const agentImg = user?.imagen_perfil_usuario || 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop'; // Elegant business profile placeholder
@@ -97,7 +97,7 @@ const BioAgent = () => {
                 Hola, es un placer saludarte. Creo firmemente que adquirir una propiedad es mucho más que firmar un contrato: es sembrar la semilla de tu historia familiar o consolidar un patrimonio que perdurará por generaciones.
               </p>
               <p>
-                Por ello, en ROOT nos especializamos en ofrecer lotes campestres, terrenos y desarrollos con **certeza jurídica absoluta** y en entornos de gran valor ecológico y alta plusvalía. Mi compromiso es guiarte con transparencia, honestidad y soluciones de pago a tu medida.
+                Por ello, en Agencia nos especializamos en ofrecer lotes campestres, terrenos y desarrollos con **certeza jurídica absoluta** y en entornos de gran valor ecológico y alta plusvalía. Mi compromiso es guiarte con transparencia, honestidad y soluciones de pago a tu medida.
               </p>
             </div>
 
