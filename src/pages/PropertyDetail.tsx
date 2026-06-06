@@ -80,7 +80,7 @@ const PropertyDetail = () => {
   return (
     <>
       <Helmet>
-        <title>{property.nombre} | {site?.site_name || 'ROOT Inmobiliaria'}</title>
+        <title>{property.nombre} | {site?.site_name || 'Agencia'}</title>
         <meta name="description" content={property.descripcion ?? property.nombre} />
       </Helmet>
 

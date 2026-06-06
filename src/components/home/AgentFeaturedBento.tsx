@@ -4,7 +4,7 @@ import { ChevronRight, LayoutGrid, TreePine } from 'lucide-react';
 import { useProperties } from '@/hooks/useProperties';
 import PropertyCard from '../PropertyCard';
 
-const FeaturedBentoRoot = () => {
+const AgentFeaturedBento = () => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
   const { properties, isLoading } = useProperties({ limit: 6 });
@@ -138,4 +138,4 @@ const FeaturedBentoRoot = () => {
   );
 };
 
-export default FeaturedBentoRoot;
+export default AgentFeaturedBento;

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useSiteUser } from '@/hooks/useSiteUser';
 import { MessageSquare, Mail, Phone, Send, TreePine } from 'lucide-react';
 
-const BioRoot = () => {
+const BioAgent = () => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
   const { user } = useSiteUser();
@@ -152,4 +152,4 @@ const BioRoot = () => {
   );
 };
 
-export default BioRoot;
+export default BioAgent;

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Sparkles, Map, Landmark } from 'lucide-react';
 
-const ServicesRoot = () => {
+const AgentServices = () => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -100,4 +100,4 @@ const ServicesRoot = () => {
   );
 };
 
-export default ServicesRoot;
+export default AgentServices;

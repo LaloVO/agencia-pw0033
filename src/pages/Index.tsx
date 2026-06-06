@@ -1,17 +1,17 @@
 import { Helmet } from 'react-helmet-async';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import HeroRoot from '@/components/home/HeroRoot';
-import PhilosophyRoot from '@/components/home/PhilosophyRoot';
-import ServicesRoot from '@/components/home/ServicesRoot';
-import FeaturedBentoRoot from '@/components/home/FeaturedBentoRoot';
-import BioRoot from '@/components/home/BioRoot';
+import AgentHero from '@/components/home/AgentHero';
+import AgentPhilosophy from '@/components/home/AgentPhilosophy';
+import AgentServices from '@/components/home/AgentServices';
+import AgentFeaturedBento from '@/components/home/AgentFeaturedBento';
+import BioAgent from '@/components/home/BioAgent';
 import { useSiteUser } from '@/hooks/useSiteUser';
 
 const Index = () => {
   const { site, user } = useSiteUser();
   
-  const brandName = site?.site_name || 'ROOT Inmobiliaria';
+  const brandName = site?.site_name || 'Agencia';
   const agentName = user?.nombre_usuario || 'nuestro equipo';
 
   return (
@@ -28,11 +28,11 @@ const Index = () => {
         <Navbar />
 
         <main className="relative z-10">
-          <HeroRoot />
-          <PhilosophyRoot />
-          <ServicesRoot />
-          <FeaturedBentoRoot />
-          <BioRoot />
+          <AgentHero />
+          <AgentPhilosophy />
+          <AgentServices />
+          <AgentFeaturedBento />
+          <BioAgent />
         </main>
 
         <Footer />

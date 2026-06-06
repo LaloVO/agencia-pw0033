@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Compass, ShieldCheck, Landmark, Leaf } from 'lucide-react';
 
-const PhilosophyRoot = () => {
+const AgentPhilosophy = () => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
 
@@ -59,7 +59,7 @@ const PhilosophyRoot = () => {
             <p className={`font-sans text-sm md:text-base text-muted-foreground leading-relaxed mb-8 transition-all duration-1000 delay-200 ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}>
-              En ROOT Inmobiliaria, nos alejamos del corretaje tradicional para enfocarnos en la esencia del patrimonio: la tierra y su historia. Cada terreno campestre y residencia seleccionada en nuestro portafolio cumple con un riguroso estándar de belleza natural, viabilidad y seguridad jurídica.
+              En Agencia, nos alejamos del corretaje tradicional para enfocarnos en la esencia del patrimonio: la tierra y su historia. Cada terreno campestre y residencia seleccionada en nuestro portafolio cumple con un riguroso estándar de belleza natural, viabilidad y seguridad jurídica.
             </p>
             
             <p className={`font-sans text-xs md:text-sm text-primary/95 italic font-medium leading-relaxed transition-all duration-1000 delay-300 ${
@@ -129,4 +129,4 @@ const PhilosophyRoot = () => {
   );
 };
 
-export default PhilosophyRoot;
+export default AgentPhilosophy;

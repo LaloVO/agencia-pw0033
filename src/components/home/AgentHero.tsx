@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Search, MapPin, TreePine } from 'lucide-react';
 import { useSiteUser } from '@/hooks/useSiteUser';
 
-const HeroRoot = () => {
+const AgentHero = () => {
   const [isVisible, setIsVisible] = useState(false);
   const [query, setQuery] = useState('');
   const [action, setAction] = useState('1'); // '1' = Venta, '2' = Renta
@@ -101,7 +101,7 @@ const HeroRoot = () => {
           }
         }
       } catch (error) {
-        console.error('Error geocoding in HeroRoot:', error);
+        console.error('Error geocoding in AgentHero:', error);
       }
     }
     
@@ -274,4 +274,4 @@ const HeroRoot = () => {
   );
 };
 
-export default HeroRoot;
+export default AgentHero;

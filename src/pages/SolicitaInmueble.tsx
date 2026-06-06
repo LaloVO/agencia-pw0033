@@ -8,7 +8,7 @@ import { TreePine } from "lucide-react";
 export default function SolicitaInmueble() {
   const { site, user } = useSiteUser();
 
-  const brandName = site?.site_name || "ROOT Inmobiliaria";
+  const brandName = site?.site_name || "Agencia";
   const agentName = user?.nombre_usuario || "nuestro equipo";
 
   return (

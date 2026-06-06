@@ -17,7 +17,7 @@ const Footer = () => {
   const { site, user } = useSiteUser();
   const currentYear = new Date().getFullYear();
 
-  const brandName = site?.site_name || 'ROOT Inmobiliaria';
+  const brandName = site?.site_name || 'Agencia';
 
   return (
     <footer className="pt-24 pb-12 px-6 md:px-12 border-t border-primary/10 bg-transparent relative z-10">

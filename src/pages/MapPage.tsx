@@ -222,10 +222,10 @@ const MapPage = () => {
   return (
     <>
       <Helmet>
-        <title>{site?.site_name || 'ROOT Inmobiliaria'} | Explorar Propiedades y Terrenos</title>
+        <title>{site?.site_name || 'Agencia'} | Explorar Propiedades y Terrenos</title>
         <meta
           name="description"
-          content={`Explora el catálogo exclusivo de terrenos campestres, casas y desarrollos de ${site?.site_name || 'ROOT Inmobiliaria'} en el mapa interactivo.`}
+          content={`Explora el catálogo exclusivo de terrenos campestres, casas y desarrollos de ${site?.site_name || 'Agencia'} en el mapa interactivo.`}
         />
       </Helmet>
 
